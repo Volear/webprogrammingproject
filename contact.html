@@ -1,0 +1,70 @@
+<!-- Contact page for the TSU website project containing a functional form and shared site navigation. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact TSU</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">TSU</span>
+      <div>
+        <h1>Tbilisi State University</h1>
+        <p>Get in touch</p>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="why-tsu.html">Why TSU</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h2>Contact TSU</h2>
+      <p>If you have questions about admission, programs, or campus life, use the contact form below.</p>
+    </section>
+
+    <section class="contact-grid">
+      <article class="contact-info">
+        <h3>Visit or write</h3>
+        <p>Tbilisi State University, Ilia Chavchavadze Ave 1, Tbilisi, Georgia</p>
+        <p>Email: info@tsu.edu.ge</p>
+      </article>
+      <article class="contact-form-card">
+        <form id="contactForm">
+          <fieldset>
+            <legend>Send a message</legend>
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Your full name" required>
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Admission question" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+            <button class="button button-primary" type="submit">Submit</button>
+          </fieldset>
+        </form>
+        <p class="form-response" id="formResponse" aria-live="polite"></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="current-year"></span> Tbilisi State University. All content is based on public information about TSU.</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
